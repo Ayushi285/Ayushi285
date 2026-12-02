@@ -71,12 +71,14 @@ analyst = {
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🛡️ **[nightwatch-soc](https://github.com/Ayushi285/nightwatch-soc)** | A SOC in Docker: Wazuh + Suricata watching a deliberately weak host, an attacker running scripted scenarios, ATT&CK-mapped detections and L1/L2 triage playbooks. | Wazuh · Suricata · Kali · Docker |
-| 🔎 **[logsentinel](https://github.com/Ayushi285/logsentinel)** | Log-based threat detection engine — YAML rules (match / threshold / sequence), event correlation, scoring, and a self-contained HTML triage report. | Python · MITRE ATT&CK |
-| 📡 **[netpulse](https://github.com/Ayushi285/netpulse)** | Async network & service uptime monitor with an incident engine (thresholds, auto-resolve, escalation), a FastAPI API and a live NOC dashboard. | Python · FastAPI · asyncio |
-| 🌐 **[routeforge](https://github.com/Ayushi285/routeforge)** | Dockerised enterprise network: VLSM, OSPF over a WireGuard tunnel, central DHCP relay, NAT and guest ACLs — with fault-injection drills. | FRR · WireGuard · Docker |
+| ✅ **[ControlWatch](https://github.com/Ayushi285/controlwatch)** | Compliance monitoring and audit evidence: 42 CIS-style Linux checks mapped to ISO/IEC 27001:2022 Annex A and NIST CSF 2.0, with before/after scans and a per-control evidence pack. | Python · YAML · Docker |
+| 📒 **[RiskLedger](https://github.com/Ayushi285/riskledger)** | Risk register and Statement of Applicability: turns SOC incidents and failed controls into scored, owned, treated risks on a 5×5 matrix, plus an SoA for all 93 Annex A controls. | Python · ISO/IEC 27005 |
+| 🛡️ **[NightWatch SOC](https://github.com/Ayushi285/nightwatch-soc)** | A SOC in Docker: Wazuh + Suricata watching a deliberately weak host, an attacker running scripted scenarios, ATT&CK-mapped detections and L1/L2 triage playbooks. | Wazuh · Suricata · Kali · Docker |
+| 🔎 **[LogSentinel](https://github.com/Ayushi285/logsentinel)** | Log analysis and alert triage engine: YAML rules (match / threshold / sequence), event correlation, scoring, and a self-contained HTML triage report. | Python · MITRE ATT&CK |
+| 📡 **[NetPulse](https://github.com/Ayushi285/netpulse)** | Async network & service uptime monitor with an incident engine (thresholds, auto-resolve, escalation), a FastAPI API and a live NOC dashboard. | Python · FastAPI · asyncio |
+| 🌐 **[RouteForge](https://github.com/Ayushi285/routeforge)** | Dockerised enterprise network: VLSM, OSPF over a WireGuard tunnel, central DHCP relay, NAT and guest ACLs, with fault-injection drills. | FRR · WireGuard · Docker |
 
-> Together these walk the SOC path end to end: **network fundamentals → monitoring → detection → full SOC triage.**
+> Together these connect the threats to the business: **what attacks happen → are systems configured to standard → what the risk means and what to do about it.**
 
 ---
 
