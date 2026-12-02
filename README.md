@@ -4,15 +4,9 @@
   Edit the three placeholders marked TODO (LinkedIn, email, location) and push.
 -->
 
-<a href="https://github.com/Ayushi285">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ayushi%20Vaishnav&fontColor=ffffff&fontSize=46&desc=Security%20Operations%20%7C%20Blue%20Team%20%7C%20Network%20Defence&descSize=18&descAlignY=62&animation=fadeIn" alt="Ayushi Vaishnav" width="100%"/>
-</a>
+<img src="./header.svg" alt="Ayushi Vaishnav, Security Operations, Blue Team, Network Defence" width="100%"/>
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=SOC+%2F+Monitoring+aspirant;Detecting+the+attack+before+it+becomes+an+incident;Wazuh+%2B+Suricata+%2B+MITRE+ATT%26CK;Networks%2C+Linux%2C+Windows%2C+Cloud" alt="typing tagline"/>
-
-<br/>
 
 <!-- TODO: replace the # links with your real LinkedIn / email -->
 <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -90,14 +84,7 @@ analyst = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayushi285&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight&icon_color=38bdf8&title_color=38bdf8" alt="stats"/>
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Ayushi285&hide_border=true&theme=tokyonight&ring=38bdf8&fire=ef4444&currStreakLabel=38bdf8" alt="streak"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushi285&layout=compact&hide_border=true&theme=tokyonight&title_color=38bdf8&langs_count=8" alt="top languages"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ayushi285&theme=onedark&no-frame=true&column=7&margin-w=8&title_color=38bdf8" alt="trophies" width="100%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayushi285&theme=tokyo-night&hide_border=true&color=38bdf8&line=38bdf8&point=ef4444&area=true" alt="activity graph" width="100%"/>
 
 </div>
 
@@ -106,7 +93,5 @@ analyst = {
 <div align="center">
 
 ### 💬 _"You can't protect what you can't see."_
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
 </div>
